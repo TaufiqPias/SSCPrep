@@ -1,0 +1,506 @@
+{
+  "testTitle": "SSC Bangla Prose - Sample",
+  "durationMinutes": 30,
+  "questions": [
+    {
+      "question": "Who wrote 'Pratyupakar' (প্রত্যুপকার)?",
+      "options": [
+        "Bankim Chandra Chattopadhyay",
+        "Ishwar Chandra Vidyasagar",
+        "Pramatha Chaudhuri",
+        "Sarat Chandra Chattopadhyay"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "What does the word 'Pratyupakar' (প্রত্যুপকার) mean?",
+      "options": [
+        "Returning harm with harm",
+        "Refusing to help",
+        "Helping only oneself",
+        "Returning a favour with a favour"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "Who wrote 'Phuler Bibaha' (ফুলের বিবাহ)?",
+      "options": [
+        "Ishwar Chandra Vidyasagar",
+        "Bankim Chandra Chattopadhyay",
+        "Rabindranath Tagore",
+        "S. Wajed Ali"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Which is the first Bengali novel of Bankim Chandra Chattopadhyay?",
+      "options": [
+        "Durgeshnandini",
+        "Kapalkundala",
+        "Anandamath",
+        "Krishnakanter Will"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Who wrote the story 'Suba' (সুভা)?",
+      "options": [
+        "Sarat Chandra Chattopadhyay",
+        "Manik Bandyopadhyay",
+        "Rabindranath Tagore",
+        "Bibhutibhushan Bandyopadhyay"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "What is the full name of the heroine of 'Suba'?",
+      "options": [
+        "Suhasini",
+        "Subhashini",
+        "Sunayana",
+        "Sumitra"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Who is the author of 'Library' (লাইব্রেরি)?",
+      "options": [
+        "Rabindranath Tagore",
+        "Pramatha Chaudhuri",
+        "Muhammad Shahidullah",
+        "Motahar Hossain Chowdhury"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Who wrote the essay 'Boi Pora' (বই পড়া)?",
+      "options": [
+        "Rabindranath Tagore",
+        "Mohammad Lutfar Rahman",
+        "Pramatha Chaudhuri",
+        "Anisuzzaman"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Which was the pen name of Pramatha Chaudhuri?",
+      "options": [
+        "Banaphul",
+        "Satyapir",
+        "Birbal",
+        "Tekchand"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "'Nobody can give education to another; it must be earned.' From which piece is this line?",
+      "options": [
+        "Boi Pora",
+        "Nirih Bangali",
+        "Palli Sahitya",
+        "Nimgach"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Who wrote the story 'Abhagir Swarga' (অভাগীর স্বর্গ)?",
+      "options": [
+        "Rabindranath Tagore",
+        "Manik Bandyopadhyay",
+        "Abu Ishaque",
+        "Sarat Chandra Chattopadhyay"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "What is the name of Abhagi's son in 'Abhagir Swarga'?",
+      "options": [
+        "Apu",
+        "Rahman",
+        "Pratap",
+        "Kangali"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "Which is a novel by Sarat Chandra Chattopadhyay?",
+      "options": [
+        "Padma Nadir Majhi",
+        "Devdas",
+        "Pather Panchali",
+        "Surya-Dighal Bari"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Who wrote 'Nirih Bangali' (নিরীহ বাঙালি)?",
+      "options": [
+        "Jahanara Imam",
+        "Mamtazuddin Ahmed",
+        "Rokeya Sakhawat Hossain",
+        "Rabindranath Tagore"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Which of these is a work of Rokeya Sakhawat Hossain?",
+      "options": [
+        "Deshe Bideshe",
+        "Sultana's Dream",
+        "Pather Dabi",
+        "Hajar Bachhar Dhare"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Who wrote the essay 'Palli Sahitya' (পল্লিসাহিত্য)?",
+      "options": [
+        "Mohammad Wajed Ali",
+        "Humayun Azad",
+        "Muhammad Shahidullah",
+        "Syed Mujtaba Ali"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "What is Muhammad Shahidullah best known as?",
+      "options": [
+        "Linguist",
+        "Novelist",
+        "Filmmaker",
+        "Lyricist"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Who wrote 'Udyam O Parishram' (উদ্যম ও পরিশ্রম)?",
+      "options": [
+        "Kazi Nazrul Islam",
+        "Banaphul",
+        "Mohammad Lutfar Rahman",
+        "S. Wajed Ali"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Who wrote the book 'Unnata Jibon'?",
+      "options": [
+        "S. Wajed Ali",
+        "Humayun Azad",
+        "Anisuzzaman",
+        "Mohammad Lutfar Rahman"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "Who wrote 'Jibone Shilper Sthan' (জীবনে শিল্পের স্থান)?",
+      "options": [
+        "S. Wajed Ali",
+        "Motahar Hossain Chowdhury",
+        "Anisuzzaman",
+        "Syed Mujtaba Ali"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Who wrote 'Bhabishyater Bangali'?",
+      "options": [
+        "S. Wajed Ali",
+        "Zahir Raihan",
+        "Manik Bandyopadhyay",
+        "Abu Ishaque"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Who wrote 'Aam-Anthir Bhenpu' (আম-আঁটির ভেঁপু)?",
+      "options": [
+        "Bibhutibhushan Bandyopadhyay",
+        "Rabindranath Tagore",
+        "Sarat Chandra Chattopadhyay",
+        "Banaphul"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "'Aam-Anthir Bhenpu' is taken from which novel?",
+      "options": [
+        "Aranyak",
+        "Chander Pahar",
+        "Pather Panchali",
+        "Devdas"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Who wrote 'Manush Muhammad (S.)' (মানুষ মুহম্মদ)?",
+      "options": [
+        "Syed Mujtaba Ali",
+        "Mohammad Wajed Ali",
+        "Motahar Hossain Chowdhury",
+        "Muhammad Shahidullah"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Who wrote the story 'Nimgach' (নিমগাছ)?",
+      "options": [
+        "Manik Bandyopadhyay",
+        "Ranesh Dasgupta",
+        "Banaphul",
+        "Abu Ishaque"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Who wrote under the pen name 'Banaphul'?",
+      "options": [
+        "Subodh Ghosh",
+        "Balai Chand Mukhopadhyay",
+        "Tarashankar Bandyopadhyay",
+        "Bibhutibhushan Mukhopadhyay"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Who wrote 'Upekkhito Shaktir Udbodhon' (উপেক্ষিত শক্তির উদ্বোধন)?",
+      "options": [
+        "Rabindranath Tagore",
+        "Kazi Nazrul Islam",
+        "Motahar Hossain Chowdhury",
+        "Zahir Raihan"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Which is the first poetry collection of Kazi Nazrul Islam?",
+      "options": [
+        "Sanchita",
+        "Bisher Banshi",
+        "Chhayanot",
+        "Agniveena"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "Who wrote 'Shikkha O Manushyatwa' (শিক্ষা ও মনুষ্যত্ব)?",
+      "options": [
+        "Muhammad Shahidullah",
+        "Pramatha Chaudhuri",
+        "Mohammad Wajed Ali",
+        "Motahar Hossain Chowdhury"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "Who wrote 'Probash Bandhu' (প্রবাস বন্ধু)?",
+      "options": [
+        "Hayat Mamud",
+        "Syed Mujtaba Ali",
+        "Anisuzzaman",
+        "Humayun Azad"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Who wrote the travelogue 'Deshe Bideshe'?",
+      "options": [
+        "Zahir Raihan",
+        "Syed Mujtaba Ali",
+        "Manik Bandyopadhyay",
+        "Bibhutibhushan Bandyopadhyay"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Who wrote the story 'Mamatadi' (মমতাদি)?",
+      "options": [
+        "Banaphul",
+        "Manik Bandyopadhyay",
+        "Bibhutibhushan Bandyopadhyay",
+        "Syed Mujtaba Ali"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "What was the real name of Manik Bandyopadhyay?",
+      "options": [
+        "Sunil Gangopadhyay",
+        "Prabodh Kumar Bandyopadhyay",
+        "Samaresh Basu",
+        "Narayan Gangopadhyay"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Who wrote the story 'Rahmaner Ma' (রহমানের মা)?",
+      "options": [
+        "Ranesh Dasgupta",
+        "Abu Ishaque",
+        "Zahir Raihan",
+        "Banaphul"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "On which page does 'Rahmaner Ma' begin in the book?",
+      "options": [
+        "92",
+        "104",
+        "111",
+        "100"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "Who wrote the story 'Bonmanush' (বনমানুষ)?",
+      "options": [
+        "Abu Ishaque",
+        "Ranesh Dasgupta",
+        "Manik Bandyopadhyay",
+        "Zahir Raihan"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Who wrote the novel 'Surya-Dighal Bari'?",
+      "options": [
+        "Manik Bandyopadhyay",
+        "Zahir Raihan",
+        "Bibhutibhushan Bandyopadhyay",
+        "Abu Ishaque"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "Who wrote 'Ekattorer Dinguli' (একাত্তরের দিনগুলি)?",
+      "options": [
+        "Jahanara Imam",
+        "Rokeya Sakhawat Hossain",
+        "Mamtazuddin Ahmed",
+        "Anisuzzaman"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "By what title is Jahanara Imam known?",
+      "options": [
+        "Shaheed Janani (Mother of Martyrs)",
+        "Pioneer of women's awakening",
+        "Unconquered storyteller",
+        "Rebel poet"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "What is the name of the author's martyred son in 'Ekattorer Dinguli'?",
+      "options": [
+        "Azad",
+        "Riaz",
+        "Rumi",
+        "Babu"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Who wrote 'Swadhinata Amar Swadhinata' (স্বাধীনতা আমার স্বাধীনতা)?",
+      "options": [
+        "Jahanara Imam",
+        "Zahir Raihan",
+        "Hayat Mamud",
+        "Mamtazuddin Ahmed"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "What kind of writer is Mamtazuddin Ahmed best known as?",
+      "options": [
+        "Novelist",
+        "Travel writer",
+        "Lyricist",
+        "Playwright"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "Who wrote 'Ekusher Golpo' (একুশের গল্প)?",
+      "options": [
+        "Abu Ishaque",
+        "Anisuzzaman",
+        "Zahir Raihan",
+        "Humayun Azad"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Which of these films was directed by Zahir Raihan?",
+      "options": [
+        "Devdas",
+        "Pather Panchali",
+        "Jibon Theke Neya",
+        "Ghare Baire"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Who wrote 'Amader Sanskriti' (আমাদের সংস্কৃতি)?",
+      "options": [
+        "Muhammad Shahidullah",
+        "Hayat Mamud",
+        "Anisuzzaman",
+        "Syed Mujtaba Ali"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Who wrote the book 'Muslim-Manas O Bangla Sahitya'?",
+      "options": [
+        "Humayun Azad",
+        "Anisuzzaman",
+        "Hayat Mamud",
+        "Motahar Hossain Chowdhury"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Who wrote 'Sahityer Rup O Riti' (সাহিত্যের রূপ ও রীতি)?",
+      "options": [
+        "Anisuzzaman",
+        "Motahar Hossain Chowdhury",
+        "Pramatha Chaudhuri",
+        "Hayat Mamud"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "Who wrote 'Bangla Shabdo' (বাঙলা শব্দ)?",
+      "options": [
+        "Humayun Azad",
+        "Hayat Mamud",
+        "Muhammad Shahidullah",
+        "Zahir Raihan"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Who wrote the book 'Nari' (নারী)?",
+      "options": [
+        "Humayun Azad",
+        "Jahanara Imam",
+        "Rokeya Sakhawat Hossain",
+        "Zahir Raihan"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "In the prose list, which piece has 'Compiled' (সংকলিত) in place of an author's name?",
+      "options": [
+        "Ekusher Golpo",
+        "Bangla Shabdo",
+        "Palli Sahitya",
+        "Amader Notun Gourabgatha"
+      ],
+      "correct": 3
+    }
+  ]
+}
