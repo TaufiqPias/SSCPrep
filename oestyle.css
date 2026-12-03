@@ -3,10 +3,8 @@
 @font-face {
   font-family: "AdorshoLipi";
   src:
-    url("https://github.com/TaufiqPias/SSCPrep/blob/main/font/AdorshoLipi.woff2")
-      format("woff2"),
-    url("https://github.com/TaufiqPias/SSCPrep/blob/main/fonts/AdorshoLipi.ttf")
-      format("truetype");
+    url("font/AdorshoLipi.woff2") format("woff2"),
+    url("font/AdorshoLipi.ttf") format("truetype");
   font-weight: normal;
   font-style: normal;
   font-display: swap;
