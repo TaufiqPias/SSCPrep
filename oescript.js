@@ -14,7 +14,6 @@ const CONFIG = {
   },
   durationMinutes: 30, // the question file can override with "durationMinutes"
   correctMark: 1,
-  negativeMark: 0.25,
   autoAdvanceMs: 1200, // pause after answering before moving on
   sets: ["A", "B", "C", "D"], // every set has the same questions in a different order
   shareUrl: "https://taufiqpias.github.io/SSCPrep/", // used by the "Copy Link" button
@@ -185,7 +184,6 @@ function applyExam(data) {
   ["chip-minutes", "info-minutes"].forEach(
     (id) => ($(id).textContent = minutes),
   );
-  $("info-negative").textContent = CONFIG.negativeMark;
   $("timer-text").textContent = fmt(durationSec);
 }
 
@@ -608,10 +606,7 @@ function computeResult() {
 
   const n = questions.length;
   const unanswered = n - correct - wrong;
-  const score = Math.max(
-    0,
-    correct * CONFIG.correctMark - wrong * CONFIG.negativeMark,
-  );
+  const score = correct * CONFIG.correctMark;
   const totalMarks = n * CONFIG.correctMark;
   const percentage = (score / totalMarks) * 100;
   const timeSeconds = Math.min(
