@@ -1,506 +1,431 @@
 {
-  "testTitle": "SSC Bangla Prose - Sample",
+  "testTitle": "Bangla 1st Paper - Prose (1-5)",
   "durationMinutes": 30,
   "questions": [
     {
-      "question": "Who wrote 'Pratyupakar' (প্রত্যুপকার)?",
-      "options": [
-        "Bankim Chandra Chattopadhyay",
-        "Ishwar Chandra Vidyasagar",
-        "Pramatha Chaudhuri",
-        "Sarat Chandra Chattopadhyay"
-      ],
+      "question": "ঈশ্বরচন্দ্র বিদ্যাসাগর কোন গ্রামে জন্মগ্রহণ করেন?",
+      "options": ["কাঁঠালপাড়া", "বীরসিংহ", "হরিপুর", "চণ্ডীপুর"],
       "correct": 1
     },
     {
-      "question": "What does the word 'Pratyupakar' (প্রত্যুপকার) mean?",
+      "question": "বিদ্যাসাগর কত সালে 'বর্ণপরিচয়' প্রকাশ করেন?",
+      "options": ["১৮৫৮", "১৮৬৫", "১৮৬৮", "১৮৫৫"],
+      "correct": 3
+    },
+    {
+      "question": "'প্রত্যুপকার' রচনাটি কোন গ্রন্থ থেকে সংকলিত?",
       "options": [
-        "Returning harm with harm",
-        "Refusing to help",
-        "Helping only oneself",
-        "Returning a favour with a favour"
+        "আখ্যানমঞ্জরী (দ্বিতীয় ভাগ)",
+        "বেতাল পঞ্চবিংশতি",
+        "ভ্রান্তিবিলাস",
+        "সীতার বনবাস"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "খলিফা মামুন কততম আব্বাসীয় খলিফা ছিলেন?",
+      "options": ["পঞ্চম", "ষষ্ঠ", "সপ্তম", "অষ্টম"],
+      "correct": 2
+    },
+    {
+      "question": "আলী ইবনে আব্বাস আশ্রয়দাতার গৃহে কত কাল নির্ভয়ে ও নিরাপদে ছিলেন?",
+      "options": ["এক সপ্তাহ", "তিন মাস", "এক মাস", "এক বছর"],
+      "correct": 2
+    },
+    {
+      "question": "খলিফা বন্দিকে বিদায়ের সময় কয়টি করে অশ্ব, খচ্চর ও উট উপহার দিয়েছিলেন?",
+      "options": ["দশটি করে", "পাঁচটি করে", "সাতটি করে", "বারোটি করে"],
+      "correct": 0
+    },
+    {
+      "question": "বন্দি ব্যক্তি আলীর মুক্তির প্রস্তাবে সম্মত হননি; এর মাধ্যমে তাঁর কোন গুণ সবচেয়ে স্পষ্ট হয়?",
+      "options": [
+        "আত্মমর্যাদাবোধ ও জেদ",
+        "ভয় ও অনিশ্চয়তা",
+        "সন্দেহপ্রবণতা",
+        "কৃতজ্ঞতাবোধ ও মহানুভবতা"
       ],
       "correct": 3
     },
     {
-      "question": "Who wrote 'Phuler Bibaha' (ফুলের বিবাহ)?",
+      "question": "হস্তপদবদ্ধ ব্যক্তি সম্পর্কে খলিফা আলীকে কী আদেশ করেছিলেন?",
       "options": [
-        "Ishwar Chandra Vidyasagar",
-        "Bankim Chandra Chattopadhyay",
-        "Rabindranath Tagore",
-        "S. Wajed Ali"
+        "তৎক্ষণাৎ প্রাণদণ্ড দিতে",
+        "নিজের আলয়ে রুদ্ধ করে রাখতে এবং পরদিন তাঁর কাছে হাজির করতে",
+        "কারাগারে পাঠিয়ে ভুলে যেতে",
+        "ডেমাস্কাসে ফেরত পাঠাতে"
       ],
       "correct": 1
     },
     {
-      "question": "Which is the first Bengali novel of Bankim Chandra Chattopadhyay?",
+      "question": "'কোপানল' শব্দের অর্থ কী?",
       "options": [
-        "Durgeshnandini",
-        "Kapalkundala",
-        "Anandamath",
-        "Krishnakanter Will"
+        "ক্রোধ বা রাগের আগুন",
+        "রোষে লাল চোখ",
+        "চোখের জল",
+        "কৃপা বা অনুগ্রহ"
       ],
       "correct": 0
     },
     {
-      "question": "Who wrote the story 'Suba' (সুভা)?",
+      "question": "বাগদাদ নগরী কে, কত খ্রিষ্টাব্দে প্রতিষ্ঠা করেন?",
       "options": [
-        "Sarat Chandra Chattopadhyay",
-        "Manik Bandyopadhyay",
-        "Rabindranath Tagore",
-        "Bibhutibhushan Bandyopadhyay"
+        "খলিফা হারুনর রশীদ, ৭৬৩",
+        "খলিফা মনসুর, ৮৩৩",
+        "খলিফা মনসুর, ৭৬৩",
+        "খলিফা মামুন, ৮৩৩"
       ],
       "correct": 2
     },
     {
-      "question": "What is the full name of the heroine of 'Suba'?",
+      "question": "বঙ্কিমচন্দ্র চট্টোপাধ্যায় কত সালে কলকাতা বিশ্ববিদ্যালয় থেকে বি.এ. পরীক্ষায় উত্তীর্ণ হন?",
+      "options": ["১৮৩৮", "১৮৬৫", "১৮৯৪", "১৮৫৮"],
+      "correct": 3
+    },
+    {
+      "question": "'ফুলের বিবাহ' বঙ্কিমচন্দ্রের কোন গ্রন্থের কততম সংখ্যক লেখা?",
       "options": [
-        "Suhasini",
-        "Subhashini",
-        "Sunayana",
-        "Sumitra"
+        "'কমলাকান্তের দপ্তর'-এর সপ্তম",
+        "'কমলাকান্তের দপ্তর'-এর নবম",
+        "'লোকরহস্য'-এর নবম",
+        "'কমলাকান্তের দপ্তর'-এর দশম"
       ],
       "correct": 1
     },
     {
-      "question": "Who is the author of 'Library' (লাইব্রেরি)?",
+      "question": "কথক বিয়েটি কখন ও কোথায় দেখেছিলেন?",
       "options": [
-        "Rabindranath Tagore",
-        "Pramatha Chaudhuri",
-        "Muhammad Shahidullah",
-        "Motahar Hossain Chowdhury"
-      ],
-      "correct": 0
-    },
-    {
-      "question": "Who wrote the essay 'Boi Pora' (বই পড়া)?",
-      "options": [
-        "Rabindranath Tagore",
-        "Mohammad Lutfar Rahman",
-        "Pramatha Chaudhuri",
-        "Anisuzzaman"
+        "২৫শে বৈশাখে নসী বাবুর ফুলবাগানে",
+        "১লা বৈশাখে কথকের বাড়ির উঠানে",
+        "১লা বৈশাখে নসী বাবুর ফুলবাগানে",
+        "১লা বৈশাখে মল্লিকাপুরে"
       ],
       "correct": 2
     },
     {
-      "question": "Which was the pen name of Pramatha Chaudhuri?",
+      "question": "স্থলপদ্ম পাত্র হিসেবে নির্দোষ হলেও সম্বন্ধ হয়নি কেন?",
       "options": [
-        "Banaphul",
-        "Satyapir",
-        "Birbal",
-        "Tekchand"
-      ],
-      "correct": 2
-    },
-    {
-      "question": "'Nobody can give education to another; it must be earned.' From which piece is this line?",
-      "options": [
-        "Boi Pora",
-        "Nirih Bangali",
-        "Palli Sahitya",
-        "Nimgach"
+        "তাঁর ঘর বড়ো উঁচু, তিনি অত দূর নামেননি",
+        "তিনি বড়ো রাগী ছিলেন",
+        "তাঁর বড়ো দেমাগ ছিল",
+        "তিনি বিয়েতে অসম্মত ছিলেন"
       ],
       "correct": 0
     },
     {
-      "question": "Who wrote the story 'Abhagir Swarga' (অভাগীর স্বর্গ)?",
+      "question": "পাত্র ও তাঁর প্রতিবন্ধকতার কোন জোড়াটি সঠিক?",
       "options": [
-        "Rabindranath Tagore",
-        "Manik Bandyopadhyay",
-        "Abu Ishaque",
-        "Sarat Chandra Chattopadhyay"
+        "গন্ধরাজ – ঘর বড়ো উঁচু",
+        "জবা – বড়ো রাগী",
+        "স্থলপদ্ম – বড়ো দেমাগ",
+        "জবা – বড়ো দেমাগ"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "কনেকে ঘোমটা খোলার জন্য কে বুঝিয়েছিল?",
+      "options": [
+        "ভ্রমর ঘটক",
+        "কুসুমলতা",
+        "কন্যার পিতা মল্লিকা বৃক্ষ",
+        "সন্ধ্যাঠাকুরাণী-দিদি"
       ],
       "correct": 3
     },
     {
-      "question": "What is the name of Abhagi's son in 'Abhagir Swarga'?",
-      "options": [
-        "Apu",
-        "Rahman",
-        "Pratap",
-        "Kangali"
-      ],
-      "correct": 3
+      "question": "কোন ফুল নেশায় লাল হয়ে বরযাত্রী এসেছিল এবং সঙ্গে এনেছিল একপাল 'পিঁপড়া মোসায়েব'?",
+      "options": ["অশোক", "চাঁপা", "করবী", "কুরুবক"],
+      "correct": 0
     },
     {
-      "question": "Which is a novel by Sarat Chandra Chattopadhyay?",
+      "question": "বাতাস বাহকের কাজ ছেড়ে লুকিয়ে পড়লে বাহকের কাজ কে স্বীকার করলেন?",
+      "options": ["ভ্রমর", "নসী বাবু", "কথক (কমলাকান্ত) নিজে", "কুসুমলতা"],
+      "correct": 2
+    },
+    {
+      "question": "কনেকে স্ত্রী-আচার করে বরণ করেছিল কারা?",
       "options": [
-        "Padma Nadir Majhi",
-        "Devdas",
-        "Pather Panchali",
-        "Surya-Dighal Bari"
+        "জবা, করবী, অশোক ও কুরুবক",
+        "যূথি, মালতী, বকুল ও রজনীগন্ধা",
+        "চাঁপা, গোলাপ, স্থলপদ্ম ও গন্ধরাজ",
+        "কুসুম, সন্ধ্যা, কলিকা ও কোকিল"
       ],
       "correct": 1
     },
     {
-      "question": "Who wrote 'Nirih Bangali' (নিরীহ বাঙালি)?",
+      "question": "'সংসার অনিত্যই বটে—এই আছে এই নাই।' কথকের এই উপলব্ধির কারণ কী?",
       "options": [
-        "Jahanara Imam",
-        "Mamtazuddin Ahmed",
-        "Rokeya Sakhawat Hossain",
-        "Rabindranath Tagore"
+        "মল্লিকার বিয়ে ভেঙে যাওয়া",
+        "বরযাত্রীদের ঝগড়ায় বিয়ে পণ্ড হওয়া",
+        "কুসুমের বিয়ে অন্যত্র ঠিক হওয়া",
+        "কুসুমলতার ডাকে ঘোর কেটে ফুলের বিয়ের দৃশ্য মিলিয়ে যাওয়া"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "রবীন্দ্রনাথের 'বনফুল' কাব্য কত বছর বয়সে প্রকাশিত হয়?",
+      "options": ["বারো বছর", "ষোলো বছর", "পনেরো বছর", "আঠারো বছর"],
+      "correct": 2
+    },
+    {
+      "question": "মেয়েটির নাম 'সুভাষিণী' রাখার কারণ কী?",
+      "options": [
+        "বোনদের নামের (সুকেশিনী ও সুহাসিনী) সঙ্গে মিল রাখার অনুরোধ",
+        "সে ছোটবেলায় খুব কথা বলত",
+        "মায়ের পছন্দ",
+        "পিতামহের নামের সঙ্গে মিল"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "বাণীকণ্ঠের ঘর কোথায় অবস্থিত ছিল?",
+      "options": [
+        "গোঁসাইদের বাড়ির পাশে",
+        "নদীর একেবারে উপরেই",
+        "চণ্ডীপুর হাটের কাছে",
+        "তেঁতুলতলার পাশে"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "সুভার অন্তরঙ্গ দুটি গাভীর নাম কী?",
+      "options": [
+        "সর্বশী ও শ্যামলী",
+        "পাঙ্গুলি ও কপিলা",
+        "লক্ষ্মী ও পাঙ্গুলি",
+        "সর্বশী ও পাঙ্গুলি"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "মাছ ধরার সময় প্রতাপ কেমন সঙ্গীকে সবচেয়ে শ্রেষ্ঠ মনে করত?",
+      "options": [
+        "কৌতুকপ্রিয় সঙ্গী",
+        "ধৈর্যশীল সঙ্গী",
+        "গান জানা সঙ্গী",
+        "বাক্যহীন সঙ্গী"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "চণ্ডীপুরের নদীটিকে লেখক কীসের সঙ্গে তুলনা করেছেন?",
+      "options": ["জলকুমারীর", "গৃহস্থঘরের মেয়ের", "রাজকন্যার", "কিশলয়ের"],
+      "correct": 1
+    },
+    {
+      "question": "সুভা কখন অসময়ে তার মূক বন্ধু গাভী দুটির কাছে আসত?",
+      "options": [
+        "গৃহে যেদিন কোনো কঠিন কথা শুনত",
+        "যেদিন প্রতাপ মাছ ধরত না",
+        "যেদিন গোয়ালে বাছুর জন্মাত",
+        "যেদিন নদীতে বান আসত"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "সুভার চোখের ভাষা সম্পর্কে লেখক কী বলেছেন?",
+      "options": [
+        "ক্ষীণ ও ম্লান",
+        "চঞ্চল ও চপল",
+        "অসীম উদার এবং অতলস্পর্শ গভীর",
+        "তীক্ষ্ণ ও রহস্যময়"
       ],
       "correct": 2
     },
     {
-      "question": "Which of these is a work of Rokeya Sakhawat Hossain?",
+      "question": "কলকাতায় যাওয়ার আগের রাতে সুভা নদীতটে লুটিয়ে পড়েছিল— সেটি কোন তিথির রাত?",
+      "options": ["শুক্লাদ্বাদশী", "পূর্ণিমা", "অমাবস্যা", "শুক্লাপঞ্চমী"],
+      "correct": 0
+    },
+    {
+      "question": "শেষ দৃশ্যে সুভার নদীতটের শষ্পশয্যায় লুটিয়ে পড়ার মধ্য দিয়ে কী ফুটে উঠেছে?",
       "options": [
-        "Deshe Bideshe",
-        "Sultana's Dream",
-        "Pather Dabi",
-        "Hajar Bachhar Dhare"
+        "প্রতাপের প্রতি অভিমান",
+        "প্রকৃতিকে মায়ের মতো আঁকড়ে ধরার আকুলতা",
+        "পিতামাতার প্রতি বিদ্বেষ",
+        "বিয়ের জন্য আনন্দ"
       ],
       "correct": 1
     },
     {
-      "question": "Who wrote the essay 'Palli Sahitya' (পল্লিসাহিত্য)?",
+      "question": "'লাইব্রেরি' প্রবন্ধটি রবীন্দ্রনাথের কোন গ্রন্থের অন্তর্ভুক্ত?",
       "options": [
-        "Mohammad Wajed Ali",
-        "Humayun Azad",
-        "Muhammad Shahidullah",
-        "Syed Mujtaba Ali"
+        "প্রবন্ধ সংগ্রহ",
+        "কমলাকান্তের দপ্তর",
+        "বিচিত্র প্রবন্ধ",
+        "গল্পগুচ্ছ"
       ],
       "correct": 2
     },
     {
-      "question": "What is Muhammad Shahidullah best known as?",
+      "question": "শঙ্খের মধ্যে সমুদ্রের শব্দ শোনার মতো লাইব্রেরির মধ্যে লেখক কী শুনতে বলেছেন?",
       "options": [
-        "Linguist",
-        "Novelist",
-        "Filmmaker",
-        "Lyricist"
+        "মহাপুরুষদের উপদেশ",
+        "সৈনিকদের শঙ্খধ্বনি",
+        "অতীতের কান্না",
+        "হৃদয়ের উত্থানপতনের শব্দ"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "হিমালয়ের কঠিন বরফে যেমন কত বন্যা বাঁধা আছে, তেমনি লাইব্রেরিতে কীসের বন্যা বাঁধা আছে?",
+      "options": ["ভাষার", "মানবহৃদয়ের", "আলোর", "জ্ঞানের"],
+      "correct": 1
+    },
+    {
+      "question": "অমৃতলোকের আবিষ্কারক মহাপুরুষেরা মানুষকে ডেকে কী বলেছিলেন?",
+      "options": [
+        "'তোমরা সকলে অমৃতের পুত্র, তোমরা দিব্যধামে বাস করিতেছ'",
+        "'তোমরা সকলে ভাই, তোমরা এক পৃথিবীতে বাস করিতেছ'",
+        "'তোমরা জাগ্রত হও, অন্ধকার দূর করো'",
+        "'তোমরা বিদ্রোহ করো, শৃঙ্খল ভাঙো'"
       ],
       "correct": 0
     },
     {
-      "question": "Who wrote 'Udyam O Parishram' (উদ্যম ও পরিশ্রম)?",
+      "question": "'কৈলাস' কী?",
       "options": [
-        "Kazi Nazrul Islam",
-        "Banaphul",
-        "Mohammad Lutfar Rahman",
-        "S. Wajed Ali"
+        "অতলস্পর্শ সমুদ্র",
+        "অমৃতলোকের অন্য নাম",
+        "গঙ্গার উৎসস্থল",
+        "শিবের বাসস্থান হিসেবে বর্ণিত হিমালয়ের উঁচু স্থান"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "লেখক আক্ষেপ করেছেন— বাঙালির নাম কি কেবল কোথায় লেখা থাকবে?",
+      "options": [
+        "ইংরেজি খবরের কাগজের চিঠিতে",
+        "মকদ্দমার নথির শেষ পাতায়",
+        "দরখাস্তের দ্বিতীয় পাতায়",
+        "ইতিহাসের প্রথম পাতায়"
       ],
       "correct": 2
     },
     {
-      "question": "Who wrote the book 'Unnata Jibon'?",
+      "question": "আমরা কি কেবল উঠানের মাচার উপরকার কী নিয়ে মকদ্দমা-আপিল চালাতে থাকব?",
+      "options": ["আম-কাঁঠাল", "লাউ-কুমড়া", "ধান-পাট", "বেগুন-পটল"],
+      "correct": 1
+    },
+    {
+      "question": "'লাইব্রেরি' প্রবন্ধ অনুযায়ী নিচের কোনটি সঠিক?",
       "options": [
-        "S. Wajed Ali",
-        "Humayun Azad",
-        "Anisuzzaman",
-        "Mohammad Lutfar Rahman"
+        "জীবিত ও মৃত ব্যক্তির হৃদয় পাশাপাশি এক পাড়ায় বাস করছে",
+        "বাদ ও প্রতিবাদ এখানে শত্রুর মতো আলাদা থাকে",
+        "সংশয় ও বিশ্বাস পরস্পর দূরে থাকে",
+        "দীর্ঘপ্রাণ ও স্বল্পপ্রাণ পরস্পরকে উপেক্ষা করে"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "বাঙালি-কণ্ঠের সঙ্গে মিললে কী মধুরতর হয়ে উঠবে বলে লেখক আশা করেছেন?",
+      "options": ["জন্মসংগীত", "শঙ্খধ্বনি", "বিশ্বসংগীত", "নক্ষত্রলিপি"],
+      "correct": 2
+    },
+    {
+      "question": "লেখক লাইব্রেরিকে মহাসমুদ্রের শত বৎসরের কল্লোলের সঙ্গে তুলনা করেছেন কেন?",
+      "options": [
+        "দুটোই অসীম বিশাল বলে",
+        "লাইব্রেরিতে সবসময় কোলাহল হয় বলে",
+        "দুটোই শিশুর মতো ঘুমন্ত বলে",
+        "মানবাত্মার ধ্বনি-প্রবাহ বইয়ের পাতায় নীরবে বন্দি হয়ে আছে বলে"
       ],
       "correct": 3
     },
     {
-      "question": "Who wrote 'Jibone Shilper Sthan' (জীবনে শিল্পের স্থান)?",
-      "options": [
-        "S. Wajed Ali",
-        "Motahar Hossain Chowdhury",
-        "Anisuzzaman",
-        "Syed Mujtaba Ali"
-      ],
+      "question": "প্রমথ চৌধুরী সম্পাদিত কোন পত্রিকা বাংলা সাহিত্যে চলিত ভাষারীতি প্রবর্তনে অগ্রণী ভূমিকা রাখে?",
+      "options": ["সবুজপত্র", "বীরবল", "পদচারণ", "নীললোহিত"],
       "correct": 0
     },
     {
-      "question": "Who wrote 'Bhabishyater Bangali'?",
+      "question": "প্রমথ চৌধুরীর পৈতৃক নিবাস কোথায় ছিল?",
       "options": [
-        "S. Wajed Ali",
-        "Zahir Raihan",
-        "Manik Bandyopadhyay",
-        "Abu Ishaque"
-      ],
-      "correct": 0
-    },
-    {
-      "question": "Who wrote 'Aam-Anthir Bhenpu' (আম-আঁটির ভেঁপু)?",
-      "options": [
-        "Bibhutibhushan Bandyopadhyay",
-        "Rabindranath Tagore",
-        "Sarat Chandra Chattopadhyay",
-        "Banaphul"
-      ],
-      "correct": 0
-    },
-    {
-      "question": "'Aam-Anthir Bhenpu' is taken from which novel?",
-      "options": [
-        "Aranyak",
-        "Chander Pahar",
-        "Pather Panchali",
-        "Devdas"
+        "যশোর",
+        "মেদিনীপুর জেলার বীরসিংহ",
+        "পাবনা জেলার হরিপুর",
+        "২৪ পরগনার কাঁঠালপাড়া"
       ],
       "correct": 2
     },
     {
-      "question": "Who wrote 'Manush Muhammad (S.)' (মানুষ মুহম্মদ)?",
+      "question": "'বই পড়া' প্রবন্ধটি কোথায় পঠিত হয়েছিল?",
       "options": [
-        "Syed Mujtaba Ali",
-        "Mohammad Wajed Ali",
-        "Motahar Hossain Chowdhury",
-        "Muhammad Shahidullah"
+        "স্কুলের বার্ষিক অনুষ্ঠানে",
+        "কলকাতা বিশ্ববিদ্যালয়ের সমাবর্তনে",
+        "একটি সাহিত্য সম্মেলনে",
+        "একটি লাইব্রেরির বার্ষিক সভায়"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "লেখকের মতে লাইব্রেরির সার্থকতা হাসপাতাল ও স্কুল-কলেজের তুলনায় কেমন?",
+      "options": [
+        "হাসপাতালের চাইতে একটু বেশি, স্কুল-কলেজের চাইতে কিছু কম নয়",
+        "হাসপাতালের চাইতে কিছু কম নয়, স্কুল-কলেজের চাইতে একটু বেশি",
+        "উভয়ের চাইতে অনেক কম",
+        "উভয়ের সমান"
       ],
       "correct": 1
     },
     {
-      "question": "Who wrote the story 'Nimgach' (নিমগাছ)?",
+      "question": "লেখকের মতে শিক্ষকের সার্থকতা কীসে?",
       "options": [
-        "Manik Bandyopadhyay",
-        "Ranesh Dasgupta",
-        "Banaphul",
-        "Abu Ishaque"
+        "ছাত্রকে বিদ্যা গিলিয়ে দেওয়ায়",
+        "ছাত্রকে শিক্ষা অর্জন করতে সক্ষম করায়",
+        "নোট মুখস্থ করানোয়",
+        "পরীক্ষায় পাশ করানোয়"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "স্কুল-কলেজের শিক্ষাপদ্ধতির ব্যর্থতা বোঝাতে লেখক প্রথম যে উদাহরণ দিয়েছেন, তা কী?",
+      "options": [
+        "বাজিকরের গুলি গলাধঃকরণ",
+        "পরীক্ষার্থীর নোট মুখস্থ",
+        "ফ্রান্সের শিক্ষাব্যবস্থা",
+        "শিশুকে জোর করে গরুর দুধ গেলানো"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "'France was saved by her idlers' — উক্তিটি কার বলে লেখক উল্লেখ করেছেন?",
+      "options": [
+        "প্রমথ চৌধুরী নিজের",
+        "ডেমোক্রেসির এক গুরুর",
+        "একজন জগদ্বিখ্যাত ফরাসি শিক্ষাশাস্ত্রীর",
+        "একজন ইংরেজ ব্যারিস্টারের"
       ],
       "correct": 2
     },
     {
-      "question": "Who wrote under the pen name 'Banaphul'?",
+      "question": "লেখক মুসলমান ধর্মের উদাহরণ টেনে মানবজাতিকে কীভাবে ভাগ করেছেন?",
       "options": [
-        "Subodh Ghosh",
-        "Balai Chand Mukhopadhyay",
-        "Tarashankar Bandyopadhyay",
-        "Bibhutibhushan Mukhopadhyay"
-      ],
-      "correct": 1
-    },
-    {
-      "question": "Who wrote 'Upekkhito Shaktir Udbodhon' (উপেক্ষিত শক্তির উদ্বোধন)?",
-      "options": [
-        "Rabindranath Tagore",
-        "Kazi Nazrul Islam",
-        "Motahar Hossain Chowdhury",
-        "Zahir Raihan"
-      ],
-      "correct": 1
-    },
-    {
-      "question": "Which is the first poetry collection of Kazi Nazrul Islam?",
-      "options": [
-        "Sanchita",
-        "Bisher Banshi",
-        "Chhayanot",
-        "Agniveena"
-      ],
-      "correct": 3
-    },
-    {
-      "question": "Who wrote 'Shikkha O Manushyatwa' (শিক্ষা ও মনুষ্যত্ব)?",
-      "options": [
-        "Muhammad Shahidullah",
-        "Pramatha Chaudhuri",
-        "Mohammad Wajed Ali",
-        "Motahar Hossain Chowdhury"
-      ],
-      "correct": 3
-    },
-    {
-      "question": "Who wrote 'Probash Bandhu' (প্রবাস বন্ধু)?",
-      "options": [
-        "Hayat Mamud",
-        "Syed Mujtaba Ali",
-        "Anisuzzaman",
-        "Humayun Azad"
-      ],
-      "correct": 1
-    },
-    {
-      "question": "Who wrote the travelogue 'Deshe Bideshe'?",
-      "options": [
-        "Zahir Raihan",
-        "Syed Mujtaba Ali",
-        "Manik Bandyopadhyay",
-        "Bibhutibhushan Bandyopadhyay"
-      ],
-      "correct": 1
-    },
-    {
-      "question": "Who wrote the story 'Mamatadi' (মমতাদি)?",
-      "options": [
-        "Banaphul",
-        "Manik Bandyopadhyay",
-        "Bibhutibhushan Bandyopadhyay",
-        "Syed Mujtaba Ali"
-      ],
-      "correct": 1
-    },
-    {
-      "question": "What was the real name of Manik Bandyopadhyay?",
-      "options": [
-        "Sunil Gangopadhyay",
-        "Prabodh Kumar Bandyopadhyay",
-        "Samaresh Basu",
-        "Narayan Gangopadhyay"
-      ],
-      "correct": 1
-    },
-    {
-      "question": "Who wrote the story 'Rahmaner Ma' (রহমানের মা)?",
-      "options": [
-        "Ranesh Dasgupta",
-        "Abu Ishaque",
-        "Zahir Raihan",
-        "Banaphul"
+        "কেতাবি ও যারা কেতাবি নয়",
+        "ধার্মিক ও অধার্মিক",
+        "শিক্ষিত ও অশিক্ষিত",
+        "ধনী ও দরিদ্র"
       ],
       "correct": 0
     },
     {
-      "question": "On which page does 'Rahmaner Ma' begin in the book?",
+      "question": "লেখকের মতে বর্তমান শিক্ষার অবস্থায় লাইব্রেরি কী?",
       "options": [
-        "92",
-        "104",
-        "111",
-        "100"
+        "জ্ঞানের মন্দির",
+        "সাহিত্যের কারখানা",
+        "আত্মার বিদ্যালয়",
+        "একরকম মনের হাসপাতাল"
       ],
       "correct": 3
     },
     {
-      "question": "Who wrote the story 'Bonmanush' (বনমানুষ)?",
+      "question": "লেখক লাইব্রেরিকে স্কুল-কলেজের ওপরে স্থান দেন কেন?",
       "options": [
-        "Abu Ishaque",
-        "Ranesh Dasgupta",
-        "Manik Bandyopadhyay",
-        "Zahir Raihan"
+        "লাইব্রেরিতে মানুষ স্বেচ্ছায় স্বচ্ছন্দচিত্তে স্বশিক্ষিত হওয়ার সুযোগ পায় বলে",
+        "লাইব্রেরিতে নোট মুখস্থ করার সুযোগ বেশি বলে",
+        "লাইব্রেরি স্কুল-কলেজের চেয়ে সংখ্যায় বেশি বলে",
+        "লাইব্রেরিতে শিক্ষকের সরাসরি তত্ত্বাবধান থাকে বলে"
       ],
       "correct": 0
-    },
-    {
-      "question": "Who wrote the novel 'Surya-Dighal Bari'?",
-      "options": [
-        "Manik Bandyopadhyay",
-        "Zahir Raihan",
-        "Bibhutibhushan Bandyopadhyay",
-        "Abu Ishaque"
-      ],
-      "correct": 3
-    },
-    {
-      "question": "Who wrote 'Ekattorer Dinguli' (একাত্তরের দিনগুলি)?",
-      "options": [
-        "Jahanara Imam",
-        "Rokeya Sakhawat Hossain",
-        "Mamtazuddin Ahmed",
-        "Anisuzzaman"
-      ],
-      "correct": 0
-    },
-    {
-      "question": "By what title is Jahanara Imam known?",
-      "options": [
-        "Shaheed Janani (Mother of Martyrs)",
-        "Pioneer of women's awakening",
-        "Unconquered storyteller",
-        "Rebel poet"
-      ],
-      "correct": 0
-    },
-    {
-      "question": "What is the name of the author's martyred son in 'Ekattorer Dinguli'?",
-      "options": [
-        "Azad",
-        "Riaz",
-        "Rumi",
-        "Babu"
-      ],
-      "correct": 2
-    },
-    {
-      "question": "Who wrote 'Swadhinata Amar Swadhinata' (স্বাধীনতা আমার স্বাধীনতা)?",
-      "options": [
-        "Jahanara Imam",
-        "Zahir Raihan",
-        "Hayat Mamud",
-        "Mamtazuddin Ahmed"
-      ],
-      "correct": 3
-    },
-    {
-      "question": "What kind of writer is Mamtazuddin Ahmed best known as?",
-      "options": [
-        "Novelist",
-        "Travel writer",
-        "Lyricist",
-        "Playwright"
-      ],
-      "correct": 3
-    },
-    {
-      "question": "Who wrote 'Ekusher Golpo' (একুশের গল্প)?",
-      "options": [
-        "Abu Ishaque",
-        "Anisuzzaman",
-        "Zahir Raihan",
-        "Humayun Azad"
-      ],
-      "correct": 2
-    },
-    {
-      "question": "Which of these films was directed by Zahir Raihan?",
-      "options": [
-        "Devdas",
-        "Pather Panchali",
-        "Jibon Theke Neya",
-        "Ghare Baire"
-      ],
-      "correct": 2
-    },
-    {
-      "question": "Who wrote 'Amader Sanskriti' (আমাদের সংস্কৃতি)?",
-      "options": [
-        "Muhammad Shahidullah",
-        "Hayat Mamud",
-        "Anisuzzaman",
-        "Syed Mujtaba Ali"
-      ],
-      "correct": 2
-    },
-    {
-      "question": "Who wrote the book 'Muslim-Manas O Bangla Sahitya'?",
-      "options": [
-        "Humayun Azad",
-        "Anisuzzaman",
-        "Hayat Mamud",
-        "Motahar Hossain Chowdhury"
-      ],
-      "correct": 1
-    },
-    {
-      "question": "Who wrote 'Sahityer Rup O Riti' (সাহিত্যের রূপ ও রীতি)?",
-      "options": [
-        "Anisuzzaman",
-        "Motahar Hossain Chowdhury",
-        "Pramatha Chaudhuri",
-        "Hayat Mamud"
-      ],
-      "correct": 3
-    },
-    {
-      "question": "Who wrote 'Bangla Shabdo' (বাঙলা শব্দ)?",
-      "options": [
-        "Humayun Azad",
-        "Hayat Mamud",
-        "Muhammad Shahidullah",
-        "Zahir Raihan"
-      ],
-      "correct": 0
-    },
-    {
-      "question": "Who wrote the book 'Nari' (নারী)?",
-      "options": [
-        "Humayun Azad",
-        "Jahanara Imam",
-        "Rokeya Sakhawat Hossain",
-        "Zahir Raihan"
-      ],
-      "correct": 0
-    },
-    {
-      "question": "In the prose list, which piece has 'Compiled' (সংকলিত) in place of an author's name?",
-      "options": [
-        "Ekusher Golpo",
-        "Bangla Shabdo",
-        "Palli Sahitya",
-        "Amader Notun Gourabgatha"
-      ],
-      "correct": 3
     }
   ]
 }
